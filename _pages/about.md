@@ -8,10 +8,10 @@ redirect_from:
 ---
 
 
-PhD student under the supervision of Pascal Bianchi and François Portier.
+I am a postdoctoral researcher at CERMICS, where I will begin in October 2026 under the supervision of Pierre-Cyril Aubin-Frankowski.
 
-After finishing my studies at ENSTA Paris, I started a PhD at Télécom Paris in 2023. I expect to complete my PhD the first of July 2026, and I am looking for a Postdoc position starting in July.
+I completed my PhD at Télécom Paris in July 2026, following my studies at ENSTA Paris. My doctoral research, supervised by Pascal Bianchi and François Portier, focused on the convergence of stochastic particle systems and their applications. In particular, I studied the long-time behavior of interacting particle systems such as Consensus-Based Optimization (CBO) and Stein Variational Gradient Descent (SVGD), as well as importance sampling algorithms. The slides from my PhD defense are available here.
 
-This website summarizes the publications, talks, and teaching activities I have completed during my PhD.
+This website presents my publications, talks, and teaching activities.
 
 Contact: vic'dot'priser'at'gmail'dot'com
